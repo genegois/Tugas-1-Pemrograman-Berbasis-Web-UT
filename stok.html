@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Stok Bahan Ajar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="navbar">
+    <div><b>SITTA</b></div>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+
+  <div class="container">
+    <h3>Informasi Bahan Ajar</h3>
+    <p>Peragaan Data Bahan ajar</p>
+    <div id="data" class="card"></div>
+
+    <h4>Tambah Stok (Simulasi)</h4>
+    <input id="nama" placeholder="Nama bahan">
+    <input id="kode" placeholder="Kode barang">
+    <input id="stok" type="number" placeholder="Stok">
+    <button onclick="tambah()">Tambah</button>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

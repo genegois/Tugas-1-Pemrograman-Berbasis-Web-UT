@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard SITTA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="navbar">
+    <div><b>Dashboard Aplikasi SITTA</b></div>
+    <div class="menu" id="mainMenu">
+      <button onclick="location.href='tracking.html'">Tracking Pengiriman</button>
+      <button onclick="showHistori()">Histori Transaksi Bahan Ajar</button>
+    </div>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+
+  <div class="container">
+    <h3 id="greeting"></h3>
+    <div id="content"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

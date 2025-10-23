@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Login SITTA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="center">
+    <div class="login-box">
+      <img src="assets/logo-ut.webp" alt="UT Logo" class="login-logo" onerror="this.style.display='none'">
+      <h2>Login SITTA</h2>
+      <form class="login-form" onsubmit="return false">
+        <input id="email" type="email" placeholder="Email" required>
+        <input id="password" type="password" placeholder="Password" required>
+        <button id="loginBtn" type="submit">Login</button>
+      </form>
+      <div class="login-links">
+        <button id="forgotBtn">Lupa Password</button>
+        <button id="registerBtn">Daftar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <h4 id="modalTitle"></h4>
+      <p id="modalBody"></p>
+      <button id="closeModal">Tutup</button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

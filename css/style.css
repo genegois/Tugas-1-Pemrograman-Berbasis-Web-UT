@@ -1,0 +1,265 @@
+/* Variabel warna yang digunakan di seluruh halaman */
+:root {
+  --primary: #0b63d0;
+  --primary-dark: #094fa7;
+  --bg: #f6f9ff;
+  --bg-light: #eaf1fb;
+  --text: #333;
+  --border: #ddd;
+  --shadow: rgba(0,0,0,0.1);
+}
+
+/* Reset dan style default */
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+}
+
+/* Layout container global - digunakan di semua halaman */
+.container { 
+  padding: 20px; 
+}
+
+/* Style input dan button global */
+button, input {
+  padding: 8px 14px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Style tabel global - digunakan di dashboard dan stok */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  border: 1px solid var(--border);
+}
+
+th {
+  background: var(--bg-light);
+}
+
+/* Style card global - digunakan di tracking dan stok */
+.card {
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 0 4px var(--shadow);
+  padding: 15px;
+  margin-top: 10px;
+}
+
+/* NAVBAR untuk semua halaman */
+/* Container navbar utama */
+.navbar {
+  background: var(--primary);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+/* Tombol logout di navbar */
+.logout-btn {
+  background: var(--primary);
+  color: white;
+  border-color: white;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background: white;
+  color: var(--primary);
+}
+
+/*  HALAMAN LOGIN (index.html) */
+/* Container centering untuk login box */
+.center {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Box login */
+.login-box {
+  background: white;
+  padding: 35px 30px;
+  width: 320px;
+  border-radius: 5px;
+  box-shadow: 0 0 4px var(--shadow);
+}
+
+.login-box h2 {
+  margin: 0 0 20px;
+  color: var(--primary);
+}
+
+/* Logo di halaman login */
+.login-logo {
+  display: block;
+  max-width: 120px;
+  margin: 0 auto 35px;
+}
+
+/* Form login dengan input dan button */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-form input {
+  width: 100%;
+}
+
+.login-form button {
+  background: var(--primary);
+  color: white;
+  border: none;
+}
+
+.login-form button:hover {
+  background: var(--primary-dark);
+}
+
+/* Link lupa password dan daftar */
+.login-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.login-links button {
+  background: none;
+  border: none;
+  color: var(--primary);
+}
+
+/* Modal popup untuk pesan error atau sukses */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  width: 280px;
+}
+
+.modal-content button {
+  background: var(--primary);
+  color: white;
+  margin-top: 10px;
+}
+
+/* HALAMAN DASHBOARD (dashboard.html) */
+/* Menu navigasi di dashboard */
+.menu {
+  display: flex;
+  gap: 10px;
+}
+
+/* Button di menu dashboard */
+.menu button {
+  background: var(--primary);
+  color: white;
+  border-color: white;
+  transition: 0.2s;
+}
+
+.menu button:hover {
+  background: white;
+  color: var(--primary);
+}
+
+/* Dropdown menu (jika ada) */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: var(--primary);
+  border: 1px solid white;
+  border-radius: 5px;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  padding-top: 5px;
+  margin-top: -1px;
+}
+
+.dropdown-content button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  width: 100%;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.dropdown-content button:hover {
+  background: white;
+  color: var(--primary);
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* HALAMAN TRACKING (tracking.html)  */
+/* Form pencarian tracking */
+.search-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+/* Hasil tracking */
+.tracking-header { display:flex; flex-direction:column; gap:4px; margin-bottom:8px }
+.tracking-header .muted { color: #555; font-size: 13px }
+
+.tracking-status { margin-bottom:10px; display:flex; gap:12px; align-items:center }
+.status-badge { background: var(--bg-light); color: var(--text); padding:6px 10px; border-radius: 16px; font-weight:600 }
+.status-text { margin:0; font-size: 14px }
+
+.tracking-meta { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:10px }
+.tracking-meta div { font-size: 14px }
+
+.muted { color: #666 }
+
+/* HALAMAN STOK (stok.html) */
+/* Gambar-gambar cover buku dalam tabel */
+table img {
+  max-width: 100px;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px var(--shadow);
+}
+
+/* Form input stok */
+#nama, #kode, #stok {
+  margin-right: 8px;
+  margin-bottom: 10px;
+}
